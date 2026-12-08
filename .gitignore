@@ -1,0 +1,11 @@
+# Cargo build output of the vendored upstream workspace
+upstream/target/
+target/
+
+# Local build output (just build / just deploy)
+bin/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
